@@ -1,0 +1,2 @@
+# No Python packages required; Python 3.10+.
+# Install FFmpeg and ffprobe separately for the export verifier.

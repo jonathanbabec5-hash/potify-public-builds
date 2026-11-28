@@ -52,6 +52,8 @@ A yellow leaf, a pencilled name on a seed packet, a rooftop lease: these are sma
 
 ## More development branches and original work
 
+- **VibeEdit workflow.** [From one reference photo to an approved cut](examples/vibeedit-workflow/README.md): distinct storyboard frames, saved free-queue jobs, frame-locked edits and an audio export check. Includes an offline test suite, not the full app.
+
 - **POTIFY City · A Wonderful High Life.** The November 4 teaser starts with one rooftop. The November 8 campaign draft asks what the first harvest should pay for, a bigger greenhouse or a delivery operation. Explore the original images, caption, and public game bible together. [Original marketing and design archive](https://github.com/jonathanbabec5-hash/Potify/blob/37f99867c04c8d13197def4dd964e23a661ef606/docs/marketing/ORIGINALS.md) · [Checksums for the 13 original files](https://github.com/jonathanbabec5-hash/Potify/blob/37f99867c04c8d13197def4dd964e23a661ef606/docs/marketing/SHA256SUMS)
 - **POTIFY Roots Agent Gateway.** This companion to Project Reclaim exposes a read-only wallet preview for agents over HTTP and MCP. Its launch plan proposes five independent tool calls before a paid pilot. The standalone edition includes the scanner and runs with a single install. Seven offline tests passed and payments default to disabled. [Standalone source, tests and launch plan](https://github.com/jonathanbabec5-hash/potify-roots-agent-gateway/tree/bd58b74a4d3778964a824555349609f85def79a0) · [Original integration](https://github.com/jonathanbabec5-hash/potify-reclaim-developer/tree/c73d2688451bfe5f8010865a6712e5d6050e7d72/agent-gateway)
 
