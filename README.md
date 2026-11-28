@@ -2,7 +2,7 @@
 
 > **Seed → Soil → Solana.** A connected collection of growing tools, stories, games, community experiments and developer projects.
 
-[Browse all 36 projects and try a source example](docs/PROJECT-INDEX.md) · [Read the field guide](docs/FIELD-GUIDE.md)
+[Start with the shareable handover](docs/HANDOVER.md) · [Browse all 36 projects and try a source example](docs/PROJECT-INDEX.md) · [Read the field guide](docs/FIELD-GUIDE.md)
 
 ## Choose your path
 
