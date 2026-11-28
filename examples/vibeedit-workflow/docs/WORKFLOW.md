@@ -24,3 +24,9 @@ The free queue paused and the second section resumed on the original job. The is
 `src/text_edits.py` contains the pilot's typed duration and caption parsing. A six-shot brief could specify `Shot lengths (seconds): 2.5, 2.8, 2.7, 2.2, 3.2, 2.6.` The first three durations sum to 8 seconds. `src/export_check.py` extracts file-level evidence; it cannot verify an iPhone player's mute state.
 
 Use synthetic references for new-provider tests. Public demos and volunteer queues have availability limits and their own input handling and terms. This private pilot did not establish a $0 production service, a supported alternative worker, or permission to send private media to a fallback.
+
+## Audio follow-up · November 28, 2026
+
+The second private test exported a 12-second, four-shot edit with a separate reference-guided illustration pass and an original placeholder score. Decoded audio was present throughout all four shots. The creative review rejected the synthetic sound, so a passing waveform is not a soundtrack approval. Keep source music and effects separate, pick the music excerpt by ear, and put the musical change where the story turns.
+
+The verifier now accepts one or more `--audio-window START END` options. It checks decoded RMS in each interval where sound is expected. A regression fixture proves that a loud opening cue can pass a whole-file peak test but fails if the rest of the expected soundtrack is missing. Do not include intentional quiet in the expected windows. This is an export check, not an iPhone-player test or a music-quality measurement.

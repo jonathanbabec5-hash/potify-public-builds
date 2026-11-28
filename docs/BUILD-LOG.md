@@ -44,3 +44,7 @@ Verified the release branch and file tree for all 36 catalog entries. Updated 35
 ## November 28 · A first task for every project
 
 The category index links each of the 36 projects to a specific example. Plant Doctor’s new [two-case comparison](https://github.com/jonathanbabec5-hash/potify-plant-doctor/blob/b6c6145d4ede52e23f739c9552729a846d13c78b/examples/compare-moisture.mjs) exercises the same rules as the standalone app. Running the sparse case uncovered an incorrect spider-mite explanation. The [fix and regression checks](https://github.com/jonathanbabec5-hash/potify-plant-doctor/pull/4) are on its default branch.
+
+## November 28 · audio continuity in VibeEdit
+
+Two private reference-to-edit runs established ordered stills, fixed story timings, and an audible downloaded MP4 on an iPhone in one run. The four-shot follow-up exposed the difference between an audible audio file and an approved soundtrack. The public [workflow example](../examples/vibeedit-workflow/README.md) now checks expected audio intervals and rejects a loud opening cue followed by a missing score. Eight tests passed offline. No private media, provider data, live deployment, or new campaign is included in this update.

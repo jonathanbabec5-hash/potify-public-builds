@@ -80,3 +80,16 @@ class Workflow(unittest.TestCase):
                 else:
                     with self.assertRaisesRegex(ValueError, "silent"):
                         verify(clip, 30, 144, 256)
+
+    @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "Install FFmpeg for media tests.")
+    def test_single_cue_does_not_satisfy_other_audio_windows(self):
+        with tempfile.TemporaryDirectory() as work:
+            clip = str(Path(work) / "one-cue.mp4")
+            subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-f", "lavfi", "-i", "color=c=blue:s=144x256:r=30",
+                            "-f", "lavfi", "-i", "sine=frequency=440:sample_rate=48000:duration=0.3",
+                            "-af", "apad", "-t", "2", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", clip],
+                           check=True, timeout=20)
+            self.assertGreater(verify(clip, 60, 144, 256)["peak_dbfs"], -45)
+            self.assertEqual(len(verify(clip, 60, 144, 256, audio_windows=[(0, .3)])["audio_windows"]), 1)
+            with self.assertRaisesRegex(ValueError, "Expected audible audio"):
+                verify(clip, 60, 144, 256, audio_windows=[(0, .3), (1, 2)])
