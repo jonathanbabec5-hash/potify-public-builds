@@ -1,14 +1,18 @@
 # VibeEdit
 
+**FREE TO USE. OPEN SOURCE.** The VibeEdit reference workflow is yours to run, remix, and build on under the [MIT license](examples/vibeedit-workflow/LICENSE).
+
+![VibeEdit: Beat 2:42. One image. A few good vibes.](examples/vibeedit-workflow/media/beat-242.svg)
+
+Two minutes and forty-two seconds. Take one reference image, a track and a few words about the feeling you want. Give them to your agent. Make something worth watching. Treat the clock as an invitation, not a promised runtime.
+
+**[▶ Watch the original workflow walkthrough](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/workflow-walkthrough.mp4)** · **[▶ Play the finished cut: no gameplay shots, sound on](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/built-from-the-ground-up.mp4)** · **[Get the open-source reference code](examples/vibeedit-workflow/README.md)**
+
+### Behind the film
+
 *Built From the Ground Up* starts with a seed on a workbench. Real grow photos lead into an imagined rooftop greenhouse, then the cover of *The First Cycle*. It’s the same idea told in three ways: something you grow, somewhere you can picture, and a story you can step into.
 
 VibeEdit is how we put those pieces together. We chose the shots, let the music set the pace, and made a short film from the world we’re building.
-
-**The reference workflow is free to use and open source** under the [MIT license](examples/vibeedit-workflow/LICENSE).
-
-- **[Watch the finished film](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/built-from-the-ground-up.mp4)** · 26 seconds, with music and no gameplay footage
-- [See how we made it](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/workflow-walkthrough.mp4) · original silent walkthrough
-- [Explore the workflow and source code](examples/vibeedit-workflow/README.md)
 
 ---
 
