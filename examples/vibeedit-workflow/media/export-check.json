@@ -1,0 +1,63 @@
+{
+  "frames": 780,
+  "width": 720,
+  "height": 1280,
+  "peak_dbfs": -1.8,
+  "audio_windows": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 2.133,
+      "rms_dbfs": -22.4
+    },
+    {
+      "start_sec": 2.133,
+      "end_sec": 4.333,
+      "rms_dbfs": -13.3
+    },
+    {
+      "start_sec": 4.333,
+      "end_sec": 6.467,
+      "rms_dbfs": -15.7
+    },
+    {
+      "start_sec": 6.467,
+      "end_sec": 8.633,
+      "rms_dbfs": -19.3
+    },
+    {
+      "start_sec": 8.633,
+      "end_sec": 10.767,
+      "rms_dbfs": -14.3
+    },
+    {
+      "start_sec": 10.767,
+      "end_sec": 12.933,
+      "rms_dbfs": -16.3
+    },
+    {
+      "start_sec": 12.933,
+      "end_sec": 15.067,
+      "rms_dbfs": -21.3
+    },
+    {
+      "start_sec": 15.067,
+      "end_sec": 17.167,
+      "rms_dbfs": -13.6
+    },
+    {
+      "start_sec": 17.167,
+      "end_sec": 19.3,
+      "rms_dbfs": -16.4
+    },
+    {
+      "start_sec": 19.3,
+      "end_sec": 21.433,
+      "rms_dbfs": -14.3
+    },
+    {
+      "start_sec": 21.433,
+      "end_sec": 26.0,
+      "rms_dbfs": -14.0
+    }
+  ]
+}
