@@ -1,6 +1,8 @@
 # VIBEEDIT: BEAT 2:42
 
-![VibeEdit: Beat 2:42. One image. A few good vibes. Built by POTIFY.](examples/vibeedit-workflow/media/beat-242.svg)
+**FREE TO USE. OPEN SOURCE.** The VibeEdit reference workflow is yours to run, remix, and build on under the [MIT license](examples/vibeedit-workflow/LICENSE).
+
+![VibeEdit: Beat 2:42. One image. A few good vibes.](examples/vibeedit-workflow/media/beat-242.svg)
 
 **Two minutes and forty-two seconds.** Take one reference image, a track and a few words about the feeling you want. Give them to your agent. Make something worth watching. Then see if you can beat the developer’s challenge clock.
 
@@ -10,15 +12,14 @@
 
 1. **Find the feeling.** Read the brief and pick the references. The run starts with an excerpt selected from the supplied track, with accents at about 111 BPM.
 2. **Give the story pictures.** Prompt a four-panel image sheet: a seed, a workbench, a canal rooftop and a greenhouse. Split and review the stills; put them alongside the real source photos and artwork. The image worker was separate from the editor.
-3. **Build the cut.** Line up 11 shots, set their lengths against the beat, and tell VibeEdit what to keep in frame. Add the opening title and let the optional $POTIFY end banner have its own beat.
+3. **Build the cut.** Line up 11 shots, set their lengths against the beat, and tell VibeEdit what to keep in frame. Add the opening title and let the optional end banner have its own beat.
 4. **Approve, render, verify.** Review the order and timing in chat, approve once, then export the 26-second portrait MP4 with the music mixed in. Check picture, audible sound and seeking.
 
 The one-image **challenge** uses reference-guided image-to-image; the recorded demo uses several photos and separately generated inserts. Fades and impact shake are optional edit choices, not effects used in this cut. The walkthrough is silent and runs **2:53**, including the closing playback/check; **2:42** is the challenge clock through verified export, not the length of either video.
 
-**Run it with your agent.** The [MIT-licensed reference code](examples/vibeedit-workflow/LICENSE) and [challenge rules](examples/vibeedit-workflow/docs/BEAT-242.md) cover the approval, scene order, timing, and export checks. Bring your own compatible image worker and renderer. The hosted app and third-party models are separate.
+**Run it with your agent.** The [MIT-licensed reference code](examples/vibeedit-workflow/LICENSE) and [challenge rules](examples/vibeedit-workflow/docs/BEAT-242.md) cover the approval, scene order, timing, and export checks. Bring your own compatible image worker and renderer. The reference code is free; the hosted app, image workers, and any provider charges are separate.
 
 **One image. A few good vibes. Make the cut.**  
-*VibeEdit, built by $POTIFY.*
 
 ---
 
@@ -144,3 +145,15 @@ python3 tools/verify.py --remote
 ## Contribute
 
 Report the project, revision, device and the steps you actually tried. Project-specific changes belong in the corresponding repository. Use an issue in this directory for an incorrect mapping, scope or missing public release. See [Updating the public directory](docs/CONTRIBUTING.md).
+
+---
+
+*VibeEdit is sponsored by POTIFY.*
+
+**Seed —> Soil —>  Solana 🚀**
+
+### Act fast, while you are early.
+
+[Join POTIFY CULTURE on Discord](https://discord.gg/xzeMNk2tk)
+
+<a href="https://discord.gg/xzeMNk2tk"><img src="examples/vibeedit-workflow/media/potify-culture-discord.png" alt="Scan to join POTIFY CULTURE on Discord" width="320" height="320"></a>

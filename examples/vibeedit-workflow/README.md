@@ -1,5 +1,7 @@
 # VibeEdit · Reference photo to a finished cut
 
+**Free to use and open source.** Run, modify, or share the reference workflow under the [MIT license](LICENSE). Your choice of image worker and renderer is separate.
+
 Upload one reference, describe what happens in each scene, review the stills, then approve the edit. VibeEdit assembles the soundtrack and ordered shots into an MP4. It does not need a video generation model to make this kind of edit.
 
 This folder contains a public, offline reference implementation of the latest private pilot's workflow. It does not include the full VibeEdit app, a live provider integration, models, credentials, or any private media.

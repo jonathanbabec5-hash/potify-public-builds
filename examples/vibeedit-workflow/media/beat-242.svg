@@ -10,13 +10,13 @@
 <path d="M52 115H1148M52 479H1148" stroke="#7C9E86" stroke-opacity=".35"/>
 <g font-family="sans-serif" font-weight="800">
   <text x="56" y="85" fill="#E0EBDD" font-size="38" letter-spacing="3">VIBEEDIT</text>
-  <text x="1142" y="85" text-anchor="end" fill="#A8D8B0" font-size="27" letter-spacing="2">OPEN WORKFLOW CHALLENGE</text>
+  <text x="1142" y="85" text-anchor="end" fill="#A8D8B0" font-size="27" letter-spacing="2">FREE TO USE · OPEN SOURCE</text>
   <text x="54" y="204" fill="#F8F1DD" font-size="65" letter-spacing="3">BEAT</text>
   <text x="46" y="427" fill="url(#time)" font-size="224" font-weight="900" letter-spacing="-9">2:42</text>
   <path d="M682 247H718L742 203L774 302L803 247H862L887 185L921 322L953 247H1142" stroke="#B0F2A0" stroke-width="5" fill="none" stroke-linejoin="round" opacity=".9"/>
   <text x="1142" y="390" text-anchor="end" fill="#F8F1DD" font-size="39">ONE IMAGE.</text>
   <text x="1142" y="437" text-anchor="end" fill="#F8F1DD" font-size="39">A FEW GOOD VIBES.</text>
   <text x="56" y="530" fill="#A8D8B0" font-size="26" letter-spacing="2">TWO MINUTES AND FORTY-TWO SECONDS</text>
-  <text x="1142" y="530" text-anchor="end" fill="#F9C481" font-size="25" letter-spacing="2">BUILT BY $POTIFY</text>
+  <text x="1142" y="530" text-anchor="end" fill="#F9C481" font-size="25" letter-spacing="2">THE OPEN WORKFLOW</text>
 </g>
 </svg>
