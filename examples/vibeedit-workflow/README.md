@@ -12,6 +12,7 @@ vibeedit-workflow/
 ├── .gitignore
 ├── requirements.txt
 ├── docs/
+│   ├── BUILT-FROM-THE-GROUND-UP.md
 │   └── WORKFLOW.md
 ├── src/
 │   ├── storyboard.py
@@ -21,7 +22,7 @@ vibeedit-workflow/
     └── test_storyboard.py
 ```
 
-[Beat 2:42 challenge](docs/BEAT-242.md) · [Demo videos and playback checks](media/README.md) · [MIT license (reference code only)](LICENSE)
+[Making *Built From the Ground Up*](docs/BUILT-FROM-THE-GROUND-UP.md) · [Demo videos and playback checks](media/README.md) · [MIT license (reference code only)](LICENSE)
 
 ## Run the checks
 

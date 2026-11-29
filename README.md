@@ -1,25 +1,14 @@
-# VIBEEDIT: BEAT 2:42
+# VibeEdit
 
-**FREE TO USE. OPEN SOURCE.** The VibeEdit reference workflow is yours to run, remix, and build on under the [MIT license](examples/vibeedit-workflow/LICENSE).
+*Built From the Ground Up* starts with a seed on a workbench. Real grow photos lead into an imagined rooftop greenhouse, then the cover of *The First Cycle*. It’s the same idea told in three ways: something you grow, somewhere you can picture, and a story you can step into.
 
-![VibeEdit: Beat 2:42. One image. A few good vibes.](examples/vibeedit-workflow/media/beat-242.svg)
+VibeEdit is how we put those pieces together. We chose the shots, let the music set the pace, and made a short film from the world we’re building.
 
-**Two minutes and forty-two seconds.** Take one reference image, a track and a few words about the feeling you want. Give them to your agent. Make something worth watching. Then see if you can beat the developer’s challenge clock.
+**The reference workflow is free to use and open source** under the [MIT license](examples/vibeedit-workflow/LICENSE).
 
-**[▶ Watch the original workflow walkthrough](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/workflow-walkthrough.mp4)** · **[▶ Play the finished cut: no gameplay shots, sound on](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/built-from-the-ground-up.mp4)** · **[Get the open-source reference code](examples/vibeedit-workflow/README.md)**
-
-### What went into the run
-
-1. **Find the feeling.** Read the brief and pick the references. The run starts with an excerpt selected from the supplied track, with accents at about 111 BPM.
-2. **Give the story pictures.** Prompt a four-panel image sheet: a seed, a workbench, a canal rooftop and a greenhouse. Split and review the stills; put them alongside the real source photos and artwork. The image worker was separate from the editor.
-3. **Build the cut.** Line up 11 shots, set their lengths against the beat, and tell VibeEdit what to keep in frame. Add the opening title and let the optional end banner have its own beat.
-4. **Approve, render, verify.** Review the order and timing in chat, approve once, then export the 26-second portrait MP4 with the music mixed in. Check picture, audible sound and seeking.
-
-The one-image **challenge** uses reference-guided image-to-image; the recorded demo uses several photos and separately generated inserts. Fades and impact shake are optional edit choices, not effects used in this cut. The walkthrough is silent and runs **2:53**, including the closing playback/check; **2:42** is the challenge clock through verified export, not the length of either video.
-
-**Run it with your agent.** The [MIT-licensed reference code](examples/vibeedit-workflow/LICENSE) and [challenge rules](examples/vibeedit-workflow/docs/BEAT-242.md) cover the approval, scene order, timing, and export checks. Bring your own compatible image worker and renderer. The reference code is free; the hosted app, image workers, and any provider charges are separate.
-
-**One image. A few good vibes. Make the cut.**  
+- **[Watch the finished film](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/built-from-the-ground-up.mp4)** · 26 seconds, with music and no gameplay footage
+- [See how we made it](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/workflow-walkthrough.mp4) · original silent walkthrough
+- [Explore the workflow and source code](examples/vibeedit-workflow/README.md)
 
 ---
 
