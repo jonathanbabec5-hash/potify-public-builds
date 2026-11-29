@@ -1,18 +1,31 @@
 # VibeEdit
 
-**FREE TO USE. OPEN SOURCE.** The VibeEdit reference workflow is yours to run, remix, and build on under the [MIT license](examples/vibeedit-workflow/LICENSE).
+**FREE TO USE. OPEN SOURCE.** The public VibeEdit reference workflow is [MIT-licensed](examples/vibeedit-workflow/LICENSE). Run it with your own agent, change how it edits, and make it yours.
 
 ![VibeEdit: Beat 2:42. One image. A few good vibes.](examples/vibeedit-workflow/media/beat-242.svg)
 
-Two minutes and forty-two seconds. Take one reference image, a track and a few words about the feeling you want. Give them to your agent. Make something worth watching. Treat the clock as an invitation, not a promised runtime.
+## From a photo and a prompt to a music video
 
-**[▶ Watch the original workflow walkthrough](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/workflow-walkthrough.mp4)** · **[▶ Play the finished cut: no gameplay shots, sound on](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/built-from-the-ground-up.mp4)** · **[Get the open-source reference code](examples/vibeedit-workflow/README.md)**
+Start with an image, a track, and a few words about how it should feel. VibeEdit turns that brief into a storyboard you can approve and a cut you can tune, shot by shot and beat by beat. It’s built for an iPhone-first workflow: give direction, review the cut, and watch the export from your phone while the workers handle generation and rendering.
 
-### Behind the film
+**[▶ Watch the full workflow](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/workflow-walkthrough.mp4)** (silent walkthrough) · **[▶ Watch or download the finished music video](https://raw.githubusercontent.com/jonathanbabec5-hash/potify-public-builds/main/examples/vibeedit-workflow/media/built-from-the-ground-up.mp4)** (sound on) · **[Fork the workflow and run the checks](examples/vibeedit-workflow/README.md)**
 
-*Built From the Ground Up* starts with a seed on a workbench. Real grow photos lead into an imagined rooftop greenhouse, then the cover of *The First Cycle*. It’s the same idea told in three ways: something you grow, somewhere you can picture, and a story you can step into.
+### What happened before 2:42
 
-VibeEdit is how we put those pieces together. We chose the shots, let the music set the pace, and made a short film from the world we’re building.
+1. **Read the brief.** Review three real source photos and the supplied remix excerpt. The track’s roughly 111 BPM pulse sets the pace.
+2. **Make four new images.** The walkthrough shows the exact prompt and the returned contact sheet: seed, workbench, canal rooftop, and greenhouse. A separate image worker makes the stills.
+3. **Build the storyboard.** Split the sheet into individual frames, review them, and line up 11 shots with the source photos, *The First Cycle* artwork, and a branded end card. A seed on a workbench grows into a rooftop world you can imagine stepping into.
+4. **Edit to the beat.** VibeEdit reads the chat instructions for 9:16 framing, exact scene order, and beat-spaced shot lengths. Keep the framing steady, add the opening title, cut on strong accents, and give the end banner room to land.
+5. **Review and render.** Check the scene lineup and locked timings in chat, approve the cut, and lay the supplied music under the full edit. VibeEdit exports a 26-second vertical MP4 with H.264 video and AAC audio.
+6. **Get the finished file.** Open the export, start unmuted playback, and check that it can seek. The front-page cut replaces two gameplay shots from the walkthrough with new stills, keeping the same timing and soundtrack.
+
+**2:42 is the challenge clock.** The recorded session reached verified export in about 2:40; the full 2:53 walkthrough includes playback and the closing check. The remix excerpt was picked before recording. The walkthrough was captured in a desktop browser, so this isn’t an iPhone render benchmark.
+
+### One image. A few good vibes.
+
+The **single-image workflow** goes one step further: use reference-guided image-to-image to make distinct scenes from the same subject, then let the music guide the edit. Add a title banner, fade, or a quick impact shake if the story calls for it. This showcased run used multiple source photos and prompted inserts, and chose hard cuts instead of fades or shake. No video-generation model was used.
+
+This is the **first public release of the VibeEdit workflow**. The reference code is free to run, fork, and optimize; the hosted app and image workers are separate. Try your own reference and show what you’d do differently. [Read the production notes](examples/vibeedit-workflow/docs/BUILT-FROM-THE-GROUND-UP.md).
 
 ---
 
