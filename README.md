@@ -1,5 +1,7 @@
 # VibeEdit
 
+[Browse all 36 POTIFY projects](docs/PROJECT-INDEX.md) · [Try the Plant Doctor example](https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example) · [Explore High Life](https://github.com/jonathanbabec5-hash/Potify#find-your-way-in)
+
 **FREE TO USE. OPEN SOURCE.** The public VibeEdit reference workflow is [MIT-licensed](examples/vibeedit-workflow/LICENSE). Run it with your own agent, change how it edits, and make it yours.
 
 ![VibeEdit: Beat 2:42. One image. A few good vibes.](examples/vibeedit-workflow/media/beat-242.svg)
