@@ -1,6 +1,6 @@
 # VibeEdit
 
-[Browse all 36 POTIFY projects](docs/PROJECT-INDEX.md) · [Try the Plant Doctor example](https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example) · [Explore High Life](https://github.com/jonathanbabec5-hash/Potify#find-your-way-in)
+[Browse all 36 POTIFY projects](docs/PROJECT-INDEX.md) · [Try the Plant Doctor example](https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example) · [Playtest High Life](https://github.com/jonathanbabec5-hash/Potify#play-canopy-house)
 
 **FREE TO USE. OPEN SOURCE.** The public VibeEdit reference workflow is [MIT-licensed](examples/vibeedit-workflow/LICENSE). Run it with your own agent, change how it edits, and make it yours.
 
@@ -43,7 +43,7 @@ This is the **first public release of the VibeEdit workflow**. The reference cod
 | --- | --- | --- |
 | Growing and plant health | [Plant Doctor](https://github.com/jonathanbabec5-hash/potify-plant-doctor) · [Plant Health Journal](https://github.com/jonathanbabec5-hash/potify-plant-health) | Diagnostic rules and a local observation journal |
 | A life-sim world | [POTIFY City game](https://github.com/jonathanbabec5-hash/Potify) · [World Bible](https://github.com/jonathanbabec5-hash/potify-city-canon) | A playable baseline and a separate design registry |
-| Stories, music and film | [The First Cycle](https://github.com/jonathanbabec5-hash/potify-first-cycle-public-edition) · [Chronicles](https://github.com/jonathanbabec5-hash/potify-chronicles) · [From Seed to Smoke](https://github.com/jonathanbabec5-hash/potify-seed-to-smoke) | A public reading and listening edition and film preview |
+| Stories, music and film | [The First Cycle](https://github.com/jonathanbabec5-hash/potify-first-cycle-public-edition) · [Read Book I](https://github.com/jonathanbabec5-hash/potify-chronicles/blob/main/BOOK-I.md) · [From Seed to Smoke](https://github.com/jonathanbabec5-hash/potify-seed-to-smoke) | A public reading and listening edition and film preview |
 | Community and identity | [Greenhouse](https://github.com/jonathanbabec5-hash/potify-holder-hub) · [Potify ID](https://github.com/jonathanbabec5-hash/potify-id) | A local community beta and a separate identity pilot |
 | Wallets and payments | [Project Reclaim](https://github.com/jonathanbabec5-hash/potify-reclaim-developer) · [Green Light Pay](https://github.com/jonathanbabec5-hash/potify-green-light-pay) | Wallet recovery source and a payment simulation |
 | Agents and Solana | [Roots Agent Gateway](https://github.com/jonathanbabec5-hash/potify-roots-agent-gateway) · [TukTuk observer](https://github.com/jonathanbabec5-hash/potify-tuktuk-worker) | A read-only wallet preview and a job-payout observer |
@@ -75,11 +75,11 @@ A yellow leaf, a pencilled name on a seed packet, a rooftop lease: these are sma
 
 | If you came for… | Start here | A useful first contribution |
 | --- | --- | --- |
-| Growing | [Plant Doctor moisture example](https://github.com/jonathanbabec5-hash/potify-plant-doctor/blob/b6c6145d4ede52e23f739c9552729a846d13c78b/examples/compare-moisture.mjs) | Change moisture in one fictional case. Did the first suggested check change? |
-| A world to play in | [Roof 7B’s resident tasks](https://github.com/jonathanbabec5-hash/Potify/blob/1cfb7051dd15b886a25062e6b6831466cbaf3c9b/artifacts/potify-high-life/src/game/story.ts) | Follow a harvest into the lease story and name the first unclear step. |
-| A book, a song, a film | [Open the free edition](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) | Find Book I of The POTIFY Chronicle, listen to *The Soil Remembers (Grow Room Version)* and see if you can return to your passage. The From Seed to Smoke premiere NFT has its own [eligibility and status page](https://potify-first-cycle.wile-e-coyot.chatgpt.site/premiere/). |
+| Growing | [Compare the Plant Doctor moisture cases](https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example) | Read the two first checks side by side. Which observation changed the suggestion? |
+| A world to play in | [Open the Canopy House playtest](https://github.com/jonathanbabec5-hash/Potify#play-canopy-house) | Read the Apartment 7B lease. Use the playtest feedback link to name the last room or prompt you reached. |
+| A book, a song, a film | [Read Book I](https://github.com/jonathanbabec5-hash/potify-chronicles/blob/main/BOOK-I.md) · [Open the free edition](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) | Bookmark a chapter, listen to *The Soil Remembers (Grow Room Version)* in the free edition, and try returning to your passage. The From Seed to Smoke premiere NFT has its own [eligibility and status page](https://potify-first-cycle.wile-e-coyot.chatgpt.site/premiere/). |
 | How wallet estimates are explained | [Project Reclaim’s integer example](https://github.com/jonathanbabec5-hash/potify-reclaim-developer/blob/1de4db4fe232a2e7c6074c1c079509c33fb95fa3/src/quote.mjs) | Work out the net on paper before looking at the answer. No wallet required. |
-| Editorial tools | [Operations Workflow](https://github.com/jonathanbabec5-hash/potify-operations-workflow/blob/6ae977c5b6ffaaa8922cf48cfd2d0e98285a5ba0/lib/workflow.ts) | Change a word in an approved fixture and see what evidence the new version needs. |
+| Editorial tools | [Compare two edits to an approved post](https://github.com/jonathanbabec5-hash/potify-operations-workflow#find-your-way-in) | Look at the changed wording and the administrative note. Which edit sends the post back for approval? |
 
 [Read the field guide to all 36 projects](docs/FIELD-GUIDE.md) · [Get the public data and source map](data/field-guide-sources.json) · [Follow the builder on GitHub](https://github.com/jonathanbabec5-hash) for the next documented change. For a correction, name the project, revision, expected result and what you observed. Keep personal and production data out of public reports.
 
@@ -140,15 +140,16 @@ The 36 entries cover applications, modules, creative editions, reference tools a
 
 ## Run the directory checks
 
-Local verification uses Python 3.10+ and the standard library. Remote verification also needs an authenticated GitHub CLI. It reads public metadata and compares the owner, visibility, branch, commit and tree.
+Local verification uses Python 3.10+ and the standard library.
 
 ```sh
 git clone https://github.com/jonathanbabec5-hash/potify-public-builds.git
 cd potify-public-builds
 python3 -m unittest discover -s tests
 python3 tools/verify.py
-python3 tools/verify.py --remote
 ```
+
+With an authenticated GitHub CLI, run `python3 tools/verify.py --snapshot` to verify the recorded public commits and trees. Use `python3 tools/verify.py --remote` when you also want to identify branches that have moved since the snapshot.
 
 ## Contribute
 
