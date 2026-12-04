@@ -92,6 +92,10 @@ A yellow leaf, a pencilled name on a seed packet, a rooftop lease: these are sma
 
 - **POTIFY TukTuk worker.** Replay finalized job payouts and check how much the winner retained after fees. This observer includes the raw examples, tests, technical paper and a proposed queue-owner reporting pilot. The recorded payouts went to other workers. [Standalone observer and project plans](https://github.com/jonathanbabec5-hash/potify-tuktuk-worker/tree/30c986d5625b3b38f76eea63a212983987b3b587) · [Portfolio integration](https://github.com/jonathanbabec5-hash/potify-public-builds/pull/2)
 
+## Solana infrastructure
+
+[POTIFY TukTuk worker](tuktuk-worker/README.md) measures real SOL payouts for scheduled Solana jobs and includes an operator profile for competing on existing queues. [Mainnet measurements](tuktuk-worker/examples/RESULTS.md)
+
 ## Project directory
 
 [Browse the grouped index with current repository links](docs/PROJECT-INDEX.md). The table below records specific documentation releases; its commit-pinned links may predate current default branches.
