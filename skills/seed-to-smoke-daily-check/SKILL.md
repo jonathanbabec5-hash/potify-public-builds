@@ -25,6 +25,24 @@ The spotlight is a **swap-in module**, not a permanent VibeEdit ad. Keep it betw
 
 Example: if the short just showed a real match cut, recommend **VibeEdit**, show one source image beside its finished shot, and send interested viewers to the [public reference workflow](../../examples/vibeedit-workflow/README.md). A future episode can choose a different verified project without changing the format. Day 5’s original breakdown remains a worked example, not the default ad.
 
+### Write a game spotlight from a player’s first moment
+
+Use this pattern when a game needs more than a name and a logo. Get the actual starting scene, a distinctive feature of the world, what the current build lets players do, and the public destination before you write. If an important detail is still open, ask one focused question before recording.
+
+| Beat | What worked in High Life | How to reuse it |
+| --- | --- | --- |
+| A concrete beginning | The lease and Apartment Seven B make the viewer a new tenant before they hear a feature pitch. | Open with the first thing the player gets, sees, or does. Choose something you can show in one shot. |
+| A place worth picturing | The twenty-four-story Canopy House and rooftop grow make the building itself the hook. | Pick one specific feature that changes how you picture the world. Describe the setting without implying every floor or feature is playable. |
+| Three simple invitations | Tending the crop, meeting neighbors, and riding the elevator offer three reasons to play without saying “something for everyone.” | Name real actions for different play styles. Use playable examples, not a roadmap or a list of genre labels. |
+| Mystery without a spoiler | The neighbors’ stories fitting together rewards attention and hints at deeper lore without a lore dump. | Point to a pattern the player can notice. Don’t promise a twist, quest, or scene the current build doesn’t contain. |
+| An honest next step | “We’re still building the game” distinguishes the playable preview from the official launch; GitHub gives curious viewers a second way in. | State the current status and verify the destination. Say “see the code” unless a license covering the material supports “open source.” Use an actual tappable link location if the platform supports one. |
+
+**Approved High Life advert (verbatim):**
+
+> High Life starts with a lease to Apartment Seven B in Canopy House, a twenty-four-story skyscraper with a cannabis grow on the roof. Tend your crop, get to know the neighbors, or take the elevator to a floor you’ve never been to. The longer you live there, the more you notice how the neighbors’ stories fit together. We’re still building the game, but you can play the early build now and see the code on GitHub.
+
+Source and viewer destination: [Play Canopy House on the High Life README](https://github.com/jonathanbabec5-hash/Potify#play-canopy-house). Keep the approved full narration as the master. For a six-second Daily Check slot, choose a shorter approved excerpt or agree on a longer slot before editing; never speed up the host or quietly replace the documentary beats. Return only the spoken words when the host asks for lines to record. For the edit, prioritize the actual lease or apartment shot, then proof of whichever player action the excerpt names. Verify the live preview and fit on mobile again before release.
+
 ## Repeatable shot and cut routine
 
 Times are pacing targets for an ordinary ~49-second Short, not hard limits. Scale around the recorded voice and exact approved holds. For each beat record output in/out, source in/out, angle or motion, cut trigger, spoken cue, and sound.
