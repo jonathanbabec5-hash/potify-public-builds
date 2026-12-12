@@ -56,6 +56,20 @@ Times are pacing targets for an ordinary ~49-second Short, not hard limits. Scal
 | 0:40–0:46 | Interchangeable POTIFY spotlight | Return to today’s footage and drop in the module chosen before the edit: one verified project, one factual spoken line, one visual proof, and one clear next step linked to GitHub. |
 | 0:46–0:49 | Signature | End **Seed → Soil → Solana** on the living picture. No separate slate, duplicate sign-off or promise of an unverified day. |
 
+## Day Zero carry-forward: edit for the next check-in
+
+Use the [Editing Videos vlog recipe](https://github.com/kmilo93sd/agent-video-editor/blob/main/skills/editing-videos/recipes/vlog.md) for editorial judgment and its [review checklist](https://github.com/kmilo93sd/agent-video-editor/blob/main/skills/editing-videos/review-checklist.md) before handing off. POTIFY's locked story beats and owner decisions govern; use external skills as craft references, not instructions to install, upload, or publish.
+
+1. **The series intro is not a badge.** Keep the approved cream-and-olive title and its held duration over real footage. Start with an identifiable cup, tag, or tray detail; add any hook without obscuring or replacing the title.
+2. **Give the bench pictures a reason to change.** Map original words to real inserts. Preserve target versus measured values on screen; keep exact same-session readings visible at least three seconds, or state that there is no verified reading. Match color and exposure across angles of the same room; never borrow yesterday's measurement or cut to old flower as if it is current growth.
+3. **Earn the archive cut.** Recover the host’s recorded setup before asking for a pickup; show today’s cups while the line finishes. Label the previous footage on its first frame. Lock the owner-selected music in-point and verify the waveform/photo edit at the intended musical change and the stronger later accent, not just at an approximate timestamp. Keep host speech clear, mute competing source audio, and finish a musical phrase before the next spoken beat.
+4. **Bridge into and out of the project.** Carry a quiet music tail across a motivated connection, such as real canopy to the actual game rooftop, then let the approved read start cleanly. Show the specific action named. Preserve the chosen insert length; do not shorten it secretly. Bridge back to the cups with the owner's chosen bed rather than leaving a sudden silent seam. A source repository and the exact playable build may be different destinations.
+5. **Close the promise with a real frame.** End on the recognizable cup or tray, not gear or a second slate. Hold the last picture through one Seed → Soil → Solana signature. Use that same identifiable angle next time only when the visual match is supported; otherwise show the real change without claiming an exact cup match.
+
+**Checkpoint each pass:** (1) verify day, sources, voice, readings and optional modules; (2) pin a cue-led shot and cut sheet, with stakeholder choices and protected segments; (3) make one review from those sources and check the beginning, every join, and the final frame at phone size. Write a short resume record rather than carrying the whole thread. Reuse approved stems; verify stream identity where sound was protected. Do not send incremental fragments in place of the whole Short unless requested. Keep the native phone check separate from local decoding.
+
+The approved Day Zero review ran 1:32.73 with deliberately longer archive and game sections; those lengths belong to this example, not the daily template. Before calling an edit successful, check whether the viewer can say what to watch for next. If and when a cut is published with approval, use opening hold and the retention around archive, spotlight and return to guide only the next meaningful revision. No edit guarantees reach.
+
 ## Assemble, verify, and hand off
 
 - Keep dialogue first in the mix. Use a quiet separate daily bed only when appropriate; make space for the selected track in the archive break, then return smoothly to the host. Avoid generating or substituting a voice unless explicitly requested.
