@@ -7,6 +7,19 @@ description: Plan, edit, and review original 9:16 Seed to Smoke Daily Check shor
 
 Make the viewer remember one real detail from this check-in and give them a reason to look for it next time. Keep the format repeatable enough for the host to film in one phone take.
 
+## Full Daily Check preflight
+
+Use this for each new Short. Aim for a little over one minute, usually 1:05–1:20. A longer host take, a featured past-crop break or an explicitly selected full ad can take it longer. Let the host finish the thought; do not speed up the voice or stretch a weak shot to meet a number.
+
+Before calling a review complete, check off:
+
+- [ ] The full series intro and truthful date labels. Open on the cups or tray viewers can recognize.
+- [ ] The host's own narration, including the room check, past-crop setup, ad introduction and sign-off. If a line is missing, send one complete speech-only read covering every needed beat. Do not treat a silent workprint as the finished Short.
+- [ ] Temperature and relative humidity: show a legible same-session gauge for at least three seconds, or label documented goals **ROOM TARGETS** when the host discusses them. Never borrow a reading or draw a fake gauge. Return to the cups after the room check.
+- [ ] A clearly labeled past-crop sequence, using the sharpest verified source at full quality. Check the original export and phone preview separately before deciding the source is soft. Don't replace approved footage because a compressed preview looks rough.
+- [ ] One separately chosen spotlight or advertisement, then a return to the real tray and one Seed → Soil → Solana sign-off. Confirm whether the host chose an excerpt or the entire spot; the exact selection controls the runtime.
+- [ ] Complete playback, key frames at phone size, and a sound check across every handoff. If a required input is still open, report it as open rather than dropping the section or shipping a placeholder as finished.
+
 ## Plan before the timeline
 
 1. Recover the approved opening treatment, most recent cut sheet, original camera footage, host audio and project graphics. Use what is already approved; do not revive rejected openings or borrow the long-form cut, narration, or soundtrack. Log the reference and each source range.
@@ -16,7 +29,7 @@ Make the viewer remember one real detail from this check-in and give them a reas
 
 ## Choose the interchangeable GitHub spotlight before editing
 
-The spotlight is a **swap-in module**, not a permanent VibeEdit ad. Keep it between the story or archive break and the signature. Budget about six seconds, and set its duration before locking the day’s cut. Swapping the module must not change the check-in, gauge, music break, or sign-off.
+The spotlight is a **swap-in module**, not a permanent VibeEdit ad. Keep it between the story or archive break and the signature. Budget about six seconds, and set its duration before locking the day’s cut. Swapping the module must not change the check-in, gauge, music break, or sign-off. When the host chooses the whole advert, reserve its full running time plus a separate host lead-in; use the [Day 6 handoff](#day-6-worked-example-full-ad-handoff) as the model.
 
 1. **Research, then ask.** Pick one candidate that fits what the viewer just saw. Open the current public repository and read its README plus the exact demo, example, or feature being proposed. Verify the viewer can access the destination and that it actually delivers the promised next step. If the repo only contains a reference example or a private build has no public demo, say so. Don’t send viewers to a broken route, a private link, or a generic homepage when a better direct link exists.
 2. **Get the decision before cutting or recording the ad.** Using the grilling workflow, ask one focused question with your recommendation: “Today we show [real moment]. I’d feature [project] and send viewers straight to [verified demo or README section] because [specific connection]. Sound right?” Offer a credible alternate or “Skip this episode” if appropriate. If the host already chose the exact project and action, treat that as the decision and don’t ask again. While waiting, prepare source selects and narration without assembling an unapproved ad or hard-coding a default.
@@ -45,7 +58,7 @@ Source and viewer destination: [Play Canopy House on the High Life README](https
 
 ## Repeatable shot and cut routine
 
-Times are pacing targets for an ordinary ~49-second Short, not hard limits. Scale around the recorded voice and exact approved holds. For each beat record output in/out, source in/out, angle or motion, cut trigger, spoken cue, and sound.
+The table illustrates a compressed ~49-second cut; for the ordinary full Daily Check use the longer range above. Scale around the recorded voice and exact approved holds. For each beat record output in/out, source in/out, angle or motion, cut trigger, spoken cue, and sound.
 
 | Approx. time | Editorial beat | Direction |
 | --- | --- | --- |
@@ -100,5 +113,27 @@ For an FFmpeg check, `ffprobe -v error -show_streams -show_format review.mp4` re
 | Day 1 · 1:08.7 | Kept the cups after planting, identified the reused planting-day footage, and held the labeled archive 24 seconds over “Dirt on My Name” at 0:33.8–0:57.8. The First Cycle had its own spotlight. | The host approved the workflow. Give a featured archive section time to breathe; don't fill a quiet day with invented change or reverse the timeline back into seed bags. |
 | Day 2 · 1:13.3 | Joined the clean phrases from two original takes, with no rerecord. Held the labeled past crop from 0:28.45 to 0:53.60. Brought “LOOK WHAT WE GREW” in at 0:28.20 under the host and let it rise after the phrase. The ambience ended by 0:28.08 and returned at 0:53.63. Used real gameplay for the High Life spotlight. | The host praised the delivered edit. Full local decode passed at 1080×1920/30 fps; integrated loudness −19.8 LUFS and true peak −3.3 dBTP for this review. No track overlap between the ambience and hype windows. These are measured results, not required mix targets or a claim of iPhone playback. |
 | Day 5 · 1:09.7 | Preserved the complete original check-in, showed the same-session gauge, and used a short archive break before VibeEdit. | The host praised the cut. Use the [full Day 5 breakdown](references/day-05-breakdown.md) when a long original check-in needs to stay intact. |
+| Day 6 · 1:42.4 | Kept the complete Daily Check, used a separate full-ad handoff, and preserved the accepted archive footage frame for frame. | Follow the [Day 6 worked example](#day-6-worked-example-full-ad-handoff) for scoped replacements and complete handoffs. The full commercial length was explicitly selected for this cut. |
 
 **Next run:** Start with a new original line and one real detail to show. Check already supplied footage before asking for a new clip. If there is no confirmed change, use a different shot or hold and label reused material rather than presenting it as a new capture. Use the correct day's gauge if available; never carry a reading over. Choose the one spotlight before the edit.
+
+## Day 6 worked example: full ad handoff
+
+This private 1:42.400 review used two photos from one evening and moving footage from the following evening. Dates marked when each source was captured. The host supplied a new read, including the conditions and transitions. The room card showed documented targets, not readings from either source. The finished cut did not describe the missing check-in.
+
+| Time | Picture and sound |
+| --- | --- |
+| 0:00–0:04.4 | Full series title over the front cup. |
+| 0:04.4–0:20.7 | Original host read over the dated photos and next-evening tray footage. Change angles on the words that name them. |
+| 0:20.7–0:30.5 | Hold the temperature and humidity targets over the tray on the room-check cue. |
+| 0:30.5–0:42 | Return to the cups and let the host complete one clean past-crop setup. Bring the new music in under that line, after the quiet bed has ended. |
+| 0:42–1:04.6 | Clearly labeled past crop with the archive track. No third audio layer. |
+| 1:04.6–1:09.933 | Back on the real tray for the host's ad introduction. |
+| 1:09.933–1:35.400 | All 764 frames of the selected 25.467-second DUBBY spot at 30 fps, with its own audio. Keep the host and the documentary score out of the ad itself. |
+| 1:35.400–1:42.400 | Return to the tray and finish on the original spoken Seed → Soil → Solana. |
+
+**How to repeat the revision:** Keep the ad as a separate block. If asked to swap only that block, freeze the approved picture and sound timing around it. Let the host's introduction finish before the full ad starts, then shift the approved outro by the added duration. Check that the first and last ad words survive. Compare decoded frame hashes against the accepted cut on both protected sides and account for the new offset. Use brief edge fades if needed; re-encoded audio is not necessarily bit-identical.
+
+**What passed:** 1,938 frames before the ad handoff and 210 closing frames matched the previous review exactly, including the entire past-crop sequence. Both private exports decoded fully; the full 1080×1920 review measured −1.8 dBTP. The attached phone preview covered the handoff, not the full film. The host praised the revised cut; this is not a device certification or permission to publish.
+
+**Release boundary:** DUBBY is this episode's example, not the default ad for later Shorts. A private review does not establish brand approval, a current offer, usage rights or clearance for placement. For public release, independently verify the exact spot and placement or use an authorized alternative. Do not publish source media, voice memos, or private review links with the workflow.
