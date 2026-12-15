@@ -10,6 +10,7 @@
 | [A Wonderful High Life](https://github.com/jonathanbabec5-hash/Potify) | A runnable source baseline and a Canopy House development branch. |
 | [VibeEdit workflow](../examples/vibeedit-workflow/README.md) | A public, offline example covering staged storyboard work, frame-locked cuts and audio verification. |
 | [How VibeEdit works](../examples/vibeedit-workflow/docs/WORKFLOW.md) | The verified workflow, test boundaries, and what is not yet proven. |
+| [POTIFY skills](../skills/README.md) | Public guides and workflow summaries for filming, editing, release planning and publishing. |
 | [POTIFY GitHub account](https://github.com/jonathanbabec5-hash) | The portfolio’s repositories and other public development. |
 
 The complete project index includes growing tools, independent publishing, music and film, games, identity, wallet utilities, payments, creator operations and developer tools. The PDF summarizes milestone evidence and pins every catalogue entry to a documented commit.

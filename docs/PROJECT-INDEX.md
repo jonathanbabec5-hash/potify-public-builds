@@ -4,6 +4,8 @@
 
 This index covers 36 public project repositories. [POTIFY Public Builds](../README.md) is the 37th repository and hosts this index. Last reconciled with accessible public repositories on November 28, 2026. Private repositories are not included.
 
+[Explore POTIFY skills](../skills/README.md) to see how we plan a shot, cut a project ad and check what reached the audience.
+
 ## Grow tools
 
 | Project | Documented scope | Try one thing |

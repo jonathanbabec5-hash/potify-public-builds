@@ -1,6 +1,6 @@
 # VibeEdit
 
-[Browse all 36 POTIFY projects](docs/PROJECT-INDEX.md) · [Try the Plant Doctor example](https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example) · [Playtest High Life](https://github.com/jonathanbabec5-hash/Potify#play-canopy-house)
+[Browse all 36 POTIFY projects](docs/PROJECT-INDEX.md) · [POTIFY skills](skills/README.md) · [Try the Plant Doctor example](https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example) · [Playtest High Life](https://github.com/jonathanbabec5-hash/Potify#play-canopy-house)
 
 **FREE TO USE. OPEN SOURCE.** The public VibeEdit reference workflow is [MIT-licensed](examples/vibeedit-workflow/LICENSE). Run it with your own agent, change how it edits, and make it yours.
 
@@ -31,7 +31,11 @@ This is the **first public release of the VibeEdit workflow**. The reference cod
 
 ---
 
-## Seed to Smoke · Daily Check editing skill
+## POTIFY skills
+
+[Browse the skills directory](skills/README.md) for episode planning, daily edits, original teasers, project ads and publishing.
+
+### Seed to Smoke · Daily Check editing skill
 
 [Open the repeatable editing skill](skills/seed-to-smoke-daily-check/SKILL.md) · [Read the complete Day 5 breakdown](skills/seed-to-smoke-daily-check/references/day-05-breakdown.md)
 
