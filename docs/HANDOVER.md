@@ -9,6 +9,7 @@
 | [The First Cycle](https://potify-first-cycle.wile-e-coyot.chatgpt.site/) | The book, Grow Room recording and film premiere information. Reading and listening are separate from minting. |
 | [A Wonderful High Life](https://github.com/jonathanbabec5-hash/Potify) | A runnable source baseline and a Canopy House development branch. |
 | [VibeEdit workflow](../examples/vibeedit-workflow/README.md) | A public, offline example covering staged storyboard work, frame-locked cuts and audio verification. |
+| [Your first Codex session](CODEX-BEGINNER-WORKFLOW.md) | A phone-friendly starter prompt, review checklist, and way to measure useful work. |
 | [How VibeEdit works](../examples/vibeedit-workflow/docs/WORKFLOW.md) | The verified workflow, test boundaries, and what is not yet proven. |
 | [POTIFY skills](../skills/README.md) | Public guides and workflow summaries for filming, editing, release planning and publishing. |
 | [POTIFY GitHub account](https://github.com/jonathanbabec5-hash) | The portfolio’s repositories and other public development. |
