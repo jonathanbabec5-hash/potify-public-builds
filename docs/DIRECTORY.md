@@ -1,5 +1,7 @@
 # Repository directory tree
 
+[Browse POTIFY skills by task](../skills/README.md) · [Browse projects](PROJECT-INDEX.md)
+
 ```text
 potify-public-builds/
 ├── data/
@@ -11,11 +13,21 @@ potify-public-builds/
 │   ├── DIRECTORY.md
 │   ├── FIELD-GUIDE.md
 │   ├── GITHUB-PRESENTATION-GUIDE.md
+│   ├── HANDOVER.md
 │   ├── MARKETING.md
+│   ├── POTIFY-PROJECT-HANDOVER.pdf
 │   ├── PROJECT-INDEX.md
 │   └── WHITEPAPER.md
+├── examples/
+│   └── vibeedit-workflow/
+├── skills/
+│   ├── README.md
+│   ├── create-potify-project-ads/
+│   ├── seed-to-smoke-archive-bridge/
+│   └── seed-to-smoke-daily-check/
 ├── tests/
-│   └── test_catalog.py
+│   ├── test_catalog.py
+│   └── test_skills.py
 ├── tools/
 │   └── verify.py
 ├── .gitignore

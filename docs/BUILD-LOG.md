@@ -48,3 +48,9 @@ The category index links each of the 36 projects to a specific example. Plant Do
 ## November 28 · audio continuity in VibeEdit
 
 Two private reference-to-edit runs established ordered stills, fixed story timings, and an audible downloaded MP4 on an iPhone in one run. The four-shot follow-up exposed the difference between an audible audio file and an approved soundtrack. The public [workflow example](../examples/vibeedit-workflow/README.md) now checks expected audio intervals and rejects a loud opening cue followed by a missing score. Eight tests passed offline. No private media, provider data, live deployment, or new campaign is included in this update.
+
+## December 15, 2026 · POTIFY skills directory
+
+The [skills directory](../skills/README.md) lists eight workflows across From Seed to Smoke, project ads, and rollouts and publishing. Four entries link to public guides in their original locations. Four give sample briefs for private workflows. The directory credits the outside authors cited in Daily Check.
+
+All 14 tests passed with `python3 -m unittest discover -s tests`. The new checks cover local guides, identifiers, navigation and file links. We also checked the six external destinations on GitHub. `python3 tools/verify.py` validated the 36 project records locally. The project revisions and skill implementations are unchanged.
