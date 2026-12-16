@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sky Garden · POTIFY</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a211e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="A head-tracked window into the Sky Garden on floor 24 of Canopy House.">
+<link rel="icon" type="image/svg+xml" href="./sprout.svg">
+<link rel="stylesheet" href="./garden.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<svg aria-hidden="true" id="icons" xmlns="http://www.w3.org/2000/svg">
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.3A9.1 9.1 0 0 1 9.7 3.2 9 9 0 1 0 20.8 14.3Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5m0-14.4-1.5 1.5M6.3 17.7l-1.5 1.5"/></symbol>
+<symbol id="controls" viewBox="0 0 24 24"><path d="M3 7h9m6 0h3M3 17h3m6 0h9"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/></symbol>
+<symbol id="face" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3m8 0h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3M8 8v2m8-2v2m-4-2v5h-1m-2.5 2.5q3.5 3.3 7 0"/></symbol>
+<symbol id="center" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="1.6"/></symbol>
+<symbol id="off" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor" stroke="none"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+</svg>
+<main id="stage">
+  <canvas id="garden" tabindex="0" aria-label="Sky Garden. Drag or use arrow keys to look around. Pinch or use plus and minus for depth. Press Home to recenter."></canvas>
+  <div id="shade"></div>
+  <header>
+    <div class="identity"><img src="sprout.svg" alt="" width="34" height="34">POTIFY</div>
+    <nav aria-label="Scene controls">
+      <button class="circle" id="light" aria-label="Switch to night" title="Switch to night"><svg><use href="#moon"/></svg></button>
+      <button class="circle" id="tune" aria-label="View settings" title="View settings"><svg><use href="#controls"/></svg></button>
+    </nav>
+  </header>
+  <section id="panel">
+    <div class="where"><div class="floor">Canopy House <span>·</span> Floor 24</div><h1>Sky Garden</h1></div>
+    <div class="use">
+      <p role="status" id="hint">Drag to explore or use your front camera.</p>
+      <div class="actions">
+        <button id="camera" class="solid"><svg><use href="#face"/></svg><span>Start head tracking</span></button>
+        <button id="reset" class="circle" aria-label="Recenter view" title="Recenter view" hidden><svg><use href="#center"/></svg></button>
+      </div>
+      <div class="privacy"><svg><use href="#lock"/></svg> Camera video stays on your device</div>
+    </div>
+  </section>
+</main>
+<dialog id="settings" aria-labelledby="dialog-title">
+  <div class="row"><h2 id="dialog-title">View settings</h2><button id="done" class="circle" aria-label="Close settings"><svg><use href="#close"/></svg></button></div>
+  <div class="row"><label for="depth">Depth strength</label><output for="depth" id="amount">100%</output></div>
+  <input type="range" id="depth" min="20" max="150" step="5" value="100">
+  <label class="row option">Reverse left and right <input id="reverse" type="checkbox" role="switch"></label>
+  <label class="row option">Pause garden animation <input id="quiet" type="checkbox" role="switch"></label>
+  <p>Hold the screen still about 16 inches away. Face the camera in good light, then lean gently left or right. Tap the crosshair to set a new center.</p>
+  <p>With the camera off, drag to look around and pinch to move closer. The moon switches to night.</p>
+  <p class="note">Tracking estimates your position on this device. The camera stops when you switch tabs. No sound or video is recorded.</p>
+  <button class="outline" id="restore">Restore defaults</button>
+</dialog>
+<noscript>Enable JavaScript in Safari to explore the Sky Garden.</noscript>
+</body></html>

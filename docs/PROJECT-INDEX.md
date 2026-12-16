@@ -6,6 +6,10 @@ This index covers 36 public project repositories. [POTIFY Public Builds](../READ
 
 [Explore POTIFY skills](../skills/README.md) to see how we plan a shot, cut a project ad and check what reached the audience.
 
+## POTIFY Depth
+
+[Open the Sky Garden source and integration guide](../examples/potify-depth/). Try head tracking or touch in a scene from Canopy House, then reuse the perspective controls in a web app or game. [Follow the cross-project rollout](https://github.com/jonathanbabec5-hash/potify-public-builds/issues/20).
+
 ## Grow tools
 
 | Project | Documented scope | Try one thing |

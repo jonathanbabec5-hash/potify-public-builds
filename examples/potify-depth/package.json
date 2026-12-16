@@ -1,0 +1,14 @@
+{
+  "name": "potify-depth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Single-viewer head tracking, browser projection helpers and Canopy House’s Sky Garden demo.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "node scripts/assets.mjs",
+    "check:assets": "node scripts/assets.mjs --verify",
+    "test": "node --test",
+    "start": "node scripts/serve.mjs"
+  }
+}
