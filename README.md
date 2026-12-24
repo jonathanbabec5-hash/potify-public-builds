@@ -37,9 +37,9 @@ This is the **first public release of the VibeEdit workflow**. The reference cod
 
 ### Seed to Smoke · Daily Check editing skill
 
-[Open the repeatable editing skill](skills/seed-to-smoke-daily-check/SKILL.md) · [Read the complete Day 5 breakdown](skills/seed-to-smoke-daily-check/references/day-05-breakdown.md)
+[Open the repeatable editing skill](skills/seed-to-smoke-daily-check/SKILL.md) · [**Day 13 — best approved editing workflow**](skills/seed-to-smoke-daily-check/references/day-13-best-editing-workflow.md) · [Day 5 editorial breakdown](skills/seed-to-smoke-daily-check/references/day-05-breakdown.md)
 
-One real check-in, a readable gauge, an optional past-crop music break, one POTIFY project spotlight, and a Seed → Soil → Solana sign-off. Includes the complete annotated Day 5 cut and what to improve next.
+One real check-in, a readable gauge, an optional past-crop music break, one POTIFY project spotlight, and a Seed → Soil → Solana sign-off. Includes the approved Day 13 cut, narration-led technical checklist, music contrast experiment, and annotated Day 5 editorial reference.
 
 ---
 
