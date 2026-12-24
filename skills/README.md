@@ -33,7 +33,9 @@ Match a line of narration to a shot that shows what the host means. The shot she
 
 Build one vertical update around a real visit to the tray. Keep the host’s thought intact, show the gauge from that session and label any footage from a past crop. Return to the tray for **Seed → Soil → Solana**.
 
-**See it in practice.** The [Day 5 timeline](seed-to-smoke-daily-check/references/day-05-breakdown.md) follows the orange tag through a 35-second check-in, a room reading and a [VibeEdit](../examples/vibeedit-workflow/README.md) spotlight.
+**Current benchmark.** [Day 13 — best approved editing workflow](seed-to-smoke-daily-check/references/day-13-best-editing-workflow.md) records the complete 80-second edit, exact shot progression, original voice, modular ad, boundary checks and next-run music refinement.
+
+**Editorial reference.** The [Day 5 timeline](seed-to-smoke-daily-check/references/day-05-breakdown.md) follows the orange tag through a 35-second check-in, a room reading and a [VibeEdit](../examples/vibeedit-workflow/README.md) spotlight.
 
 ### Archive Bridge
 
