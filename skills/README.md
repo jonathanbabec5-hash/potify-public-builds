@@ -8,6 +8,7 @@ On Day 5, it was the plant beside the orange tag. These are the skills we use to
 | --- | --- |
 | A narrated episode | [Shot planning](#episode-shot-planning) |
 | One visit to the tray | [Daily Check](#daily-check) |
+| A batch of consecutive daily videos | [Mega Production](#mega-production) |
 | Two visits with a gap | [Archive Bridge](#archive-bridge) |
 | An idea for a new short | [Original teasers](#original-vertical-teasers) |
 | A project to demonstrate | [Project ads](#create-potify-project-ads) |
@@ -36,6 +37,12 @@ Build one vertical update around a real visit to the tray. Keep the host’s tho
 **Current benchmark.** [Day 13 — best approved editing workflow](seed-to-smoke-daily-check/references/day-13-best-editing-workflow.md) records the complete 80-second edit, exact shot progression, original voice, modular ad, boundary checks and next-run music refinement.
 
 **Editorial reference.** The [Day 5 timeline](seed-to-smoke-daily-check/references/day-05-breakdown.md) follows the orange tag through a 35-second check-in, a room reading and a [VibeEdit](../examples/vibeedit-workflow/README.md) spotlight.
+
+### Mega Production
+
+[Full guide](seed-to-smoke-mega-production/SKILL.md) · `seed-to-smoke-mega-production`
+
+Plan consecutive Daily Checks together, reuse authorized source assets, build distinct narration-led cut sheets, render in batches, and independently verify both media streams before handoff. Read the [portable production contract](seed-to-smoke-mega-production/references/production-contract.md), use the [batch ledger validator](seed-to-smoke-mega-production/scripts/check_batch.py), and run the [delivery verification gate](seed-to-smoke-mega-production/scripts/verify_delivery.py). Private source media and episode-specific records remain outside this public repository.
 
 ### Archive Bridge
 
