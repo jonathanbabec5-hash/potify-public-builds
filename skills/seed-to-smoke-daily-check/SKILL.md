@@ -7,6 +7,10 @@ description: Plan, edit, and review original 9:16 Seed to Smoke Daily Check shor
 
 Make the viewer remember one real detail from this check-in and give them a reason to look for it next time. Keep the format repeatable enough for the host to film in one phone take.
 
+## Current approved visual finishing benchmark — Day 10
+
+Read [Day 10 visual finishing benchmark](references/day-10-visual-finish.md) for every new or revised Short. The desired look is sourced from real sharp camera footage, natural rich color, protected framing and source-aware HDR/SDR management. Do not apply a blanket filter to graphics or ads. Day 10 defines image quality; the existing editing, original voice and music requirements remain.
+
 ## Current approved editing benchmark — Day 13
 
 Read [Day 13's accepted shot/cut workflow and technical checklist](references/day-13-best-editing-workflow.md) **before every new Daily Check**. The creator approved Day 13 on December 24, with only the music to improve. Retain [Day 05](references/day-05-breakdown.md) as the editorial benchmark for a concrete detail, a genuine host-led check-in, and clear transitions. Day 13 is the current complete execution reference: 1:20, real hands-on hook, continuous original voice phrases, full-view portrait footage, room target card, 22.6-second labeled archive, selected complete VibeEdit ad, and real tray sign-off. Do not reuse the example's source footage or timings as a default.
