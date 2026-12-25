@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate the batch checkpoint; optional local export integrity check."""
-import argparse, hashlib, json, pathlib, re, sys
+import argparse, hashlib, json, math, pathlib, re, sys
+from verify_delivery import check, rate_value
 STATES = {"pending", "blocked", "planned", "rendering", "rendered", "review-ready", "accepted"}
 GATES = ("full_decode", "visual_joins", "complete_voice_phrases", "stem_separation", "source_continuity", "ad_boundaries")
 
@@ -30,8 +31,11 @@ def validate(data, base, verify=False):
         sha = exp.get("sha256", "")
         if not re.fullmatch(r"[a-fA-F0-9]{64}", str(sha)): error("invalid SHA-256")
         w,h = exp.get("width",0),exp.get("height",0)
-        if not isinstance(w,int) or not isinstance(h,int) or w <= 0 or h <= 0 or w*16 != h*9: error("export not 9:16")
-        if not isinstance(exp.get("duration"), (int,float)) or exp["duration"] <= 0: error("invalid duration")
+        if type(w) is not int or type(h) is not int or w <= 0 or h <= 0 or w*16 != h*9: error("export not 9:16")
+        duration=exp.get("duration")
+        if isinstance(duration,bool) or not isinstance(duration,(int,float)) or not math.isfinite(duration) or duration<=0: error("invalid duration")
+        try: rate_value(exp.get("fps"))
+        except (ValueError,ZeroDivisionError,OverflowError): error("invalid fps")
         for gate in GATES:
             if qa.get(gate) is not True: error(f"QA gate not passed: {gate}")
         for gate in ("listening", "iphone"):
@@ -41,7 +45,13 @@ def validate(data, base, verify=False):
             if not p.is_file(): error("export file unavailable")
             else:
                 with p.open("rb") as f: actual = hashlib.file_digest(f, "sha256").hexdigest()
-                if actual != sha.lower(): error("export SHA-256 mismatch")
+                if actual != str(sha).lower(): error("export SHA-256 mismatch")
+                # Do not trust manifest metadata or QA booleans in place of probing the file.
+                try:
+                    media_errors,_=check(str(p),duration,True,width=w,height=h,fps=exp.get("fps"))
+                except Exception as exc:
+                    media_errors=[f"media verification failed: {exc}"]
+                for detail in media_errors: error(detail)
     missing = sorted(set(range(wanted[0],wanted[1]+1))-seen)
     if missing: errors.append(f"missing day entries: {missing}")
     return errors
