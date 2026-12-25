@@ -28,6 +28,8 @@ Enumerate every day once; statuses: pending, blocked, planned, rendering, render
   "next_action": "owner review"
 }
 ```
+Before rendering, lock expected duration, width, height and fps (integer or exact fraction string such as `30000/1001`) against the shot board; do not populate these values from the completed file to make a failed check pass. The export record carries the locked planned profile for verification.
+
 Capture shot ranges in seconds separately from output range; identify actual evidence and reason for each cut. Include source dates, factual claim vs owner observation, exact intro and outro cues, source hash, expected ad file/duration, music stems and entry/exit edges. Keep one source inventory with hashes, original metadata, duplicates, reserved later footage, verified gauge details and transcript cue index. All private.
 
 ## Resume
@@ -36,7 +38,11 @@ Read manifest first; compare requested range, board and export versions and hash
 python3 scripts/check_batch.py path/to/manifest.json
 python3 scripts/check_batch.py path/to/manifest.json --verify-files
 ```
-Path values are relative to manifest directory unless absolute. Second command verifies locally available export hashes. Ledger checks do not prove media quality or private link delivery; independently verify those. A scheduled worker or restarted session must acquire one batch lock, look at the same manifest and skip completed review-ready/accepted episodes unless specifically asked to revise.
+Path values are relative to manifest directory unless absolute. The first command checks only ledger structure/claims. The second verifies each locally available ready/accepted export hash, planned dimensions, exact rational frame rate, CFR timestamps, stream lengths, packet integrity and full decode; it requires Python 3.11+ and FFmpeg/FFprobe on PATH. A good hash or passing QA flags alone no longer count as a local export verification. Neither command proves editorial quality, human listening, device playback or private link delivery; independently verify those. A scheduled worker or restarted session must acquire one batch lock, look at the same manifest and skip completed review-ready/accepted episodes unless specifically asked to revise.
+
+## Independent acceptance before owner review (v1.3)
+
+For new review-ready or accepted entries, add the renderer/source/board identities and exact per-artifact independent editorial receipt specified in [the independent acceptance gate](independent-editorial-acceptance.md). Run `python3 scripts/check_batch.py path/to/manifest.json --verify-files --require-editorial` after uploaded read-back. Strict mode rejects missing or mismatched evidence, same recorded renderer/reviewer, absent actual visual/audio inspection, and incomplete review states. Technical-only mode is diagnostic. Owner acceptance is separately recorded and must refer to the same SHA. This does not authenticate the reviewer or authorize release.
 
 ## Demonstrated pattern
 A 12-installment run (Days 24–35) used two original master voice memos, a shared inventory and staggered genuine dated sources. It produced 12 independently planned 1080×1920 private reviews, 68–96 seconds, using separate authorized score/host/ad modules. Later larger-pot footage was reserved rather than falsely showing an earlier transplant. Every export was locally decoded; physical iPhone viewing and independent listening were not certified. This demonstrates a repeatable method, not a promise that every future batch has enough evidence or can finish within one context window. Rebuild fresh boards, never reuse the old timecodes.
