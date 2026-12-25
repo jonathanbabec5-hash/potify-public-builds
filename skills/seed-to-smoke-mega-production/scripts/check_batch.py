@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Validate the batch checkpoint; optional local export integrity check."""
+import argparse, hashlib, json, pathlib, re, sys
+STATES = {"pending", "blocked", "planned", "rendering", "rendered", "review-ready", "accepted"}
+GATES = ("full_decode", "visual_joins", "complete_voice_phrases", "stem_separation", "source_continuity", "ad_boundaries")
+
+def validate(data, base, verify=False):
+    errors = []
+    if data.get("schema") != 1: errors.append("schema must be 1")
+    if data.get("mode") != "private-review": errors.append("mode must be private-review")
+    wanted = data.get("range")
+    if not isinstance(wanted, list) or len(wanted) != 2 or not all(type(n) is int for n in wanted) or wanted[0] < 0 or wanted[1] < wanted[0]:
+        return errors + ["range must be [first_day, last_day]"]
+    seen = set()
+    for ep in data.get("episodes", []):
+        day, state = ep.get("day"), ep.get("status")
+        def error(msg): errors.append(f"day {day}: {msg}")
+        if type(day) is not int or not wanted[0] <= day <= wanted[1]: error("day outside range"); continue
+        if day in seen: error("duplicate day")
+        seen.add(day)
+        if state not in STATES: error("unknown status"); continue
+        if state in {"planned","rendering","rendered","review-ready","accepted"}:
+            for key in ("board","sources","voice","ad","music"):
+                if not ep.get(key): error(f"missing {key}")
+        if state == "blocked" and not ep.get("next_action"): error("missing next action")
+        if state not in {"review-ready","accepted"}: continue
+        exp, qa = ep.get("export", {}), ep.get("qa", {})
+        for key in ("path","sha256","duration","width","height","fps","private_link"):
+            if not exp.get(key): error(f"missing export {key}")
+        sha = exp.get("sha256", "")
+        if not re.fullmatch(r"[a-fA-F0-9]{64}", str(sha)): error("invalid SHA-256")
+        w,h = exp.get("width",0),exp.get("height",0)
+        if not isinstance(w,int) or not isinstance(h,int) or w <= 0 or h <= 0 or w*16 != h*9: error("export not 9:16")
+        if not isinstance(exp.get("duration"), (int,float)) or exp["duration"] <= 0: error("invalid duration")
+        for gate in GATES:
+            if qa.get(gate) is not True: error(f"QA gate not passed: {gate}")
+        for gate in ("listening", "iphone"):
+            if qa.get(gate) not in {"passed","not-tested"}: error(f"record {gate} as passed or not-tested")
+        if verify:
+            p = base / str(exp.get("path", ""))
+            if not p.is_file(): error("export file unavailable")
+            else:
+                with p.open("rb") as f: actual = hashlib.file_digest(f, "sha256").hexdigest()
+                if actual != sha.lower(): error("export SHA-256 mismatch")
+    missing = sorted(set(range(wanted[0],wanted[1]+1))-seen)
+    if missing: errors.append(f"missing day entries: {missing}")
+    return errors
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("manifest", type=pathlib.Path)
+    parser.add_argument("--verify-files", action="store_true")
+    args = parser.parse_args()
+    data = json.loads(args.manifest.read_text())
+    errors = validate(data, args.manifest.parent, args.verify_files)
+    if errors:
+        print("\n".join(errors), file=sys.stderr)
+        return 1
+    totals = {s: sum(e["status"] == s for e in data["episodes"]) for s in sorted(STATES)}
+    print(json.dumps({"valid": True, "counts": totals, "all_review_ready_or_accepted": totals["review-ready"] + totals["accepted"] == len(data["episodes"])}))
+    return 0
+if __name__ == "__main__": sys.exit(main())
