@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seed to Smoke Mega Production"
+  short_description: "Plan and finish whole batches of daily videos"
+  default_prompt: "Use $seed-to-smoke-mega-production to produce the next consecutive daily Shorts in one session."
