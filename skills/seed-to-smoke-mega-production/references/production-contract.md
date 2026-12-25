@@ -27,6 +27,10 @@ sha256sum review.mp4
 ```
 Check actual decoded frames just before/at/after each join (including ad and outro), plus phone-size contact sheets through each scene. Listen across each voice phrase splice and both audio handoffs. Measure an aligned isolated ambience stem over the entire hype interval with astats/volumedetect; silence means silence, not simply a lower combined peak. Use frame-accurate normalized durations to avoid single-frame prior-day label carryover. If an actual listening or iPhone test is unavailable, record not tested; do not mark passed. File properties and decode are separate from actual visual and auditory approval.
 
+## Independent editorial review
+
+Apply the [independent acceptance gate](independent-editorial-acceptance.md) to the exact final uploaded and read-back artifact, and require the separate reviewer to actually play/listen and compare source chronology/cut ranges, moving coherent portrait plant coverage, music/voice clarity and Day 05/13/18 benchmarks. Run strict ledger verification with the per-artifact receipt; unavailable review means blocked, never assumed good. Owner acceptance remains separate; the receipt is not authenticated by the checker.
+
 ## Release and version control
 One private review per episode; version subsequent revisions, keep accepted masters intact, maintain separate public release approval. Verify accessible private links and exact files before sending. Store generic reusable skill, code, templates and anonymized acceptance lessons in version control; never commit camera originals, memos, song assets, private links, secret tokens, or personal identifiers. Do not make a private folder public to solve download issues. A public posting requires a separate approved release step and relevant rights review.
 
